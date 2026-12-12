@@ -5,7 +5,7 @@
   environment.systemPackages = with pkgs; [
     spotify
     zoom-us
-    discord
+    discord-canary
     slack
     chromium
   ];
